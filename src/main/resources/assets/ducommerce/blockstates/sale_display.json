@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ducommerce:block/sale_display"
+    },
+    "facing=east": {
+      "model": "ducommerce:block/sale_display",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ducommerce:block/sale_display",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ducommerce:block/sale_display",
+      "y": 270
+    }
+  }
+}

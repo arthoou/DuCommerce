@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "G G",
+    "PVP"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "V": {
+      "item": "ducommerce:vending_box"
+    }
+  },
+  "result": {
+    "id": "ducommerce:sale_display",
+    "count": 1
+  }
+}
