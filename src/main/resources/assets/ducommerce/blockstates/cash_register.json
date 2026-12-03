@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ducommerce:block/cash_register"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "ducommerce:block/cash_register"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "ducommerce:block/cash_register"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "ducommerce:block/cash_register"
+    }
+  }
+}
